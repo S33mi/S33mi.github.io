@@ -26,11 +26,15 @@ markdown: kramdown
 kramdown:
   input: GFM
 
+# Footer
+show_excerpts: true
+
 # Minima specific
 minima:
   social_links:
     twitter: Seemi_Rauf
     github: S33mi
+  skin: auto                             # light/dark automatic
 
 header_pages:
   - about.md
