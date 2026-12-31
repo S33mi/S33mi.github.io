@@ -1,6 +1,6 @@
 ---
 layout: page
-title: 612
+title: Blog 612
 permalink: /blog/
 ---
 
