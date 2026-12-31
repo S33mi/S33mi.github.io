@@ -1,10 +1,12 @@
 ---
 layout: page
-title: Blog
+title: 612
 permalink: /blog/
 ---
 
-# Tech Blog
+# Welcome to the Tech Blog 612
+
+Notes and thoughts on **Applied AI**, **Machine Learning**, **Data Science & Business Analytics**, **Computer Networks**, **IoT**, **Cloud Computing**, **Data Center Networks**, **Software Engineering**, and **Future Technology**.
 
 Notes, experiments, and thoughts on Machine Learning, LLMs, Optimization, and Applied AI.
 
