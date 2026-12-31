@@ -1,0 +1,37 @@
+title: S33mi
+email: 
+description: >-
+  Data enthusiast & Independent Researcher. 
+  Sharing notes on Machine Learning, Deep Learning, LLMs, Optimization & Applied AI.
+baseurl: ""
+url: "https://s33mi.github.io"
+
+author:
+  name: S33mi
+  twitter: Seemi_Rauf
+  github: S33mi
+
+# Theme
+theme: minima
+
+# Plugins (GitHub Pages supports these)
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+# Blog settings
+permalink: /blog/:year/:month/:day/:title/
+markdown: kramdown
+kramdown:
+  input: GFM
+
+# Minima specific
+minima:
+  social_links:
+    twitter: Seemi_Rauf
+    github: S33mi
+
+header_pages:
+  - about.md
+  - blog.md
